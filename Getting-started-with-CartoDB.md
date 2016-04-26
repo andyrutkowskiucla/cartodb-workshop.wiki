@@ -1,12 +1,17 @@
+***
 > Open Notebook: Use the following [Google Doc](https://goo.gl/Yde3w8) during this workshop
-
 ***
 
-### What can CartoDB do?
+# What can CartoDB do?
 * [Kobe's every shot](http://graphics.latimes.com/kobe-every-shot-ever/)
 * [Panama papers](https://briankilmartin.cartodb.com/viz/54ddb5c0-f80e-11e5-9a9c-0e5db1731f59/embed_map)
 * [Photogrammar](http://photogrammar.yale.edu/map/)
 * [Urban Displacement](http://sandbox.idre.ucla.edu/web/ud)
 
-### Getting started
+# Getting started
+### Create a CartoDB account
+1. Go to the CartoDB [sign up page](https://cartodb.com/signup)
+### Create your first map
+1. Look for the following button:
+![new map](https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%2011.42.41%20AM.jpg)
 
