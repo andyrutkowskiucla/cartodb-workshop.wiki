@@ -17,4 +17,8 @@
 
 <img src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%2011.42.41%20AM.jpg" width=400>
 
+1. Choose "Data library", then click on the search (magnifying glass)
+
+<img src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%2011.43.50%20AM.jpg" width=400>
+
 
