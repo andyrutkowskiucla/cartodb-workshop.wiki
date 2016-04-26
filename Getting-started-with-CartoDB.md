@@ -14,14 +14,9 @@
 
 ### Create your first map
 1. Look for the following button:
-
-<img src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%2011.42.41%20AM.jpg" width=400>
-
+    <img src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%2011.42.41%20AM.jpg" width=400>
 2. Choose "Data library", then click on the search (magnifying glass)
-
-<img src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%2011.43.50%20AM.jpg" width=400>
-
+    <img src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%2011.43.50%20AM.jpg" width=400>
 3. In the search box, enter "earthquake"
 4. Find the dataset titled “Realtime Earthquakes” provided by the U.S. Geological Survey. Click on it and press the Create Map button.
-
-<img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%2011.49.01%20AM.jpg">
+    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%2011.49.01%20AM.jpg">
