@@ -1,5 +1,6 @@
-> Open Notebook
-Use the following [Google Doc](https://goo.gl/Yde3w8) during this workshop
+> Open Notebook: Use the following [Google Doc](https://goo.gl/Yde3w8) during this workshop
+
+***
 
 ### What can CartoDB do?
 * [Kobe's every shot](http://graphics.latimes.com/kobe-every-shot-ever/)
