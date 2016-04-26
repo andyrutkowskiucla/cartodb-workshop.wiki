@@ -1,5 +1,3 @@
-# # Welcome to the cartodb wiki!
-
 # Introduction
 What can CartoDB do?
 * [Kobe's every shot](http://graphics.latimes.com/kobe-every-shot-ever/)
