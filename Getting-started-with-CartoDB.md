@@ -40,3 +40,7 @@
 1. Experiment with the various options made available to you and note the changes on your map. 
 
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%2011.55.30%20AM.jpg">
+1. Experiment with other options: basemaps, adding elements, etc
+ 
+    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/changebasemaps.jpg">
+    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%204.32.24%20PM.jpg">
