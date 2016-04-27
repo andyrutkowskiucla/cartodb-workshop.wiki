@@ -5,4 +5,7 @@
 3. If you are in Maps view, switch to Dataset view
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%205.20.12%20PM.jpg">
 4. Click on the new dataset button
+
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%205.24.20%20PM.jpg">
+1. Find and add the class dataset that you downloaded, and click on the "Connect dataset" button
+ 
