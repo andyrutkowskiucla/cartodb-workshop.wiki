@@ -28,10 +28,24 @@ We would like a photo to appear when we hover over each marker. Also, if you cli
 		<a href="#close" class="cartodb-popup-close-button close">x</a>
 		<div class="cartodb-popup-content-wrapper">
 			<div class="cartodb-popup-content">
-				<img width=300 src="{{imageurl}}">
+				<a href="{{imageurl}}" target="_blank">
+					<img width=300 src="{{imageurl}}">
+				</a>
 				<p>{{title}}</p>
 			</div>
 		</div>
 		<div class="cartodb-popup-tip-container"></div>
 	</div>
 	```
+1. Switch to the "Hover" tab
+1. Click on the "Change HTML"
+1. Enter the following code:
+
+	```html
+	<div class="cartodb-tooltip-content-wrapper">
+		<div class="cartodb-tooltip-content">
+			<p><img width=100 src={{imageurl}}></p>
+		</div>
+	</div>
+	```
+
