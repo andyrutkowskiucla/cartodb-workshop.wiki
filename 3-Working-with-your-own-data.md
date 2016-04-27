@@ -49,3 +49,14 @@ We would like a photo to appear when we hover over each marker. Also, if you cli
 	</div>
 	```
 
+### Publish your map
+1. Find and click the "VISUALIZE" button on the top right hand corner of the page
+1. Click the "OK, CREATE MAP" button
+1. Click the "Edit metadata..." link
+
+    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/edit_metadata.png">
+1. Add a title (Map Name) and Description and save
+1. Go to "Options" and add "Fixed title" and "Fixed description"
+   
+    <img width=200 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/latimes-options.jpg">
+
