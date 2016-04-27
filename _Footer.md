@@ -1,1 +1,1 @@
-UCLA Library/IDRE
+© UCLA Digital Library © UCLA Institute for Digital Research and Education
