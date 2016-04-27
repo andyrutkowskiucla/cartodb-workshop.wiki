@@ -15,8 +15,23 @@
 ### Creating interactivity
 
 We would like a photo to appear when we hover over each marker. Also, if you click on a marker, we would like the popup window to show a larger photo.
+
 1. Click on the infowindow icon
 1. Change the width to 400
 1. Click on the "change HTML" button
+
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/infowindow_click2.png">
- 
+1. Type the following code into the custom HTML window:
+
+	```html
+	<div class="cartodb-popup v2">
+		<a href="#close" class="cartodb-popup-close-button close">x</a>
+		<div class="cartodb-popup-content-wrapper">
+			<div class="cartodb-popup-content">
+				<img width=300 src="{{imageurl}}">
+				<p>{{title}}</p>
+			</div>
+		</div>
+		<div class="cartodb-popup-tip-container"></div>
+	</div>
+	```
