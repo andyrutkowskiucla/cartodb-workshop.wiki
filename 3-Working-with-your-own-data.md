@@ -1,5 +1,5 @@
 ### Adding your own data
-1. Download the class dataset: <a href="https://ucla.box.com/s/8iqzhhb2fw8wb4ur81e7irt4khuvvfqs" target="_blank">LA Times Photo Archive</a>
+1. Download the class dataset: <a href="http://gis.ucla.edu/geodata/dataset/e92fc5f7-afe5-4455-b7f4-6e4f663e9dd8/resource/b77bff77-fd62-43fe-8df6-b09171c40d7e/download/la-times-photo-archive.csv" target="_blank">LA Times Photo Archive</a>
 2. In CartoDB, go back to your dashboard.  If you are in DATA or MAP edit mode, click on the bent arrow at the top left of your window:
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%205.16.07%20PM.jpg">
 3. If you are in Maps view, switch to Dataset view
