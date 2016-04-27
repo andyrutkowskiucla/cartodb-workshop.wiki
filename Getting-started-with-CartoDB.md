@@ -34,7 +34,7 @@
 ### Customize your map
 1. Click on the "wizards" icon on the right
 
-    <img width=400 src="https://github.com/uclamapshare/cartodb-workshop/blob/master/images/Screen%20Shot%202016-04-25%20at%2011.53.03%20AM.jpg">
+    <img width=200 src="https://github.com/uclamapshare/cartodb-workshop/blob/master/images/Screen%20Shot%202016-04-25%20at%2011.53.03%20AM.jpg">
 1. Scroll until you find "BUBBLE" as a map option, and select it
 1. For column, choose "mag" (magnitude)
 1. Experiment with the various options made available to you and note the changes on your map. 
