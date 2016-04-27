@@ -2,4 +2,12 @@
 1. Go to <a href="http://palladio.designhumanities.org/">Palladio</a> and learn about what you can do there
 1. Click on the "Start" link at the top of the page
 1. Drag and drop the class data into the Load window
+
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Palladio_loading_data.png">
+1. Click on the "Map" tab
+1. Click on the "New layer" button
+
+    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Palladio_new_layer.png">
+1. Enter a name, choose "latlng" for Places, and "Title" for Tooltip label:
+
+    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Palladio_layer_options.png">
