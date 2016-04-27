@@ -12,6 +12,9 @@
 1. Navigate the map until you are centered in Los Angeles
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/latimesmap1.jpg">
 
+***
+### Break for visualization exercise
+***
 ### Creating interactivity
 
 We would like a photo to appear when we hover over each marker. Also, if you click on a marker, we would like the popup window to show a larger photo.
