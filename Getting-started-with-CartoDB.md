@@ -20,3 +20,11 @@
 3. In the search box, enter "earthquake"
 4. Find the dataset titled “Realtime Earthquakes” provided by the U.S. Geological Survey. Click on it and press the Create Map button.
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%2011.49.01%20AM.jpg">
+
+### DATA vs MAP
+- Notice the DATA VIEW and MAP VIEW toggle
+    <img width=400 src="http://sandbox.idre.ucla.edu/sandbox/wp-content/uploads/2016/04/Screen-Shot-2016-04-25-at-4.23.13-PM.jpg">
+- Data view:
+    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%204.25.46%20PM.jpg">
+- Map view:
+    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%204.24.45%20PM.jpg">
