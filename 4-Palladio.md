@@ -4,6 +4,10 @@
 1. Drag and drop the class data into the Load window
 
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Palladio_loading_data.png">
+1. Give your data table a title by clicking on "Untitled"
+1. Click on the word "Year" and change the data type from "Number" to "Date"
+ 
+    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Palladio_number_to_date.png">
 1. Click on the "Map" tab
 1. Click on the "New layer" button
 
