@@ -60,4 +60,4 @@ We would like a photo to appear when we hover over each marker. Also, if you cli
    
     <img width=200 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/latimes-options.jpg">
 1. Find and click the "PUBLISH" button on the top right hand corner of the page
-1. Notice the different options to publish your map. Share your map by copying and pasting the "get the link" url in the <a href="https://goo.gl/Yde3w8" target="_blank">class notebook/a>
+1. Notice the different options to publish your map. Share your map by copying and pasting the "get the link" url in the <a href="https://goo.gl/Yde3w8" target="_blank">class notebook</a>
