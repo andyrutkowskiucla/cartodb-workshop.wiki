@@ -1,5 +1,5 @@
 ***
-> Open Notebook: Use the following [Google Doc](https://goo.gl/Yde3w8) during this workshop
+> Open Notebook: Use the following <a href="https://goo.gl/Yde3w8" target="_blank">Google Doc</a> during this workshop
 ***
 
 # What can CartoDB do?
