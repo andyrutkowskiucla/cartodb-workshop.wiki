@@ -6,7 +6,8 @@
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Palladio_loading_data.png">
 1. Give your data table a title by clicking on "Untitled"
 1. Click on the word "Year" and change the data type from "Number" to "Date"
- 
+
+### Map the photos
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Palladio_number_to_date.png">
 1. Click on the "Map" tab
 1. Click on the "New layer" button
@@ -15,3 +16,10 @@
 1. Enter a name, choose "latlng" for Places, and "Title" for Tooltip label:
 
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Palladio_layer_options.png">
+
+### Play with the timeline
+1. Click on the Timeline button
+1. Click inside the timeline, and drag to create a rectangle
+1. Drag the rectangle left and right and observe how the data changes on the map
+
+    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Palladio_timeline.png">
