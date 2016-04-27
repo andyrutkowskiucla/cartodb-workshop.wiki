@@ -8,4 +8,6 @@
 
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%205.24.20%20PM.jpg">
 1. Find and add the class dataset that you downloaded, and click on the "Connect dataset" button
+1. Inspect the data in data view, and switch to "MAP VIEW"
+1. Navigate the map until you are centered in Los Angeles
  
