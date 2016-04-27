@@ -1,7 +1,7 @@
 # Getting started
 ### Create a CartoDB account
 1. Go to the CartoDB [academic sign up page](https://cartodb.com/signup?plan=academy)
-
+   
 ### Create your first map
 1. Once logged in, look for the following button:
     <img src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%2011.42.41%20AM.jpg" width=400>
