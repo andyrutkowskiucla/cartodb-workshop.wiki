@@ -11,4 +11,12 @@
 1. Inspect the data in data view (what do you notice?), and then switch to "MAP VIEW"
 1. Navigate the map until you are centered in Los Angeles
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/latimesmap1.jpg">
+
+### Creating interactivity
+
+We would like a photo to appear when we hover over each marker. Also, if you click on a marker, we would like the popup window to show a larger photo.
+1. Click on the infowindow icon
+1. Change the width to 400
+1. Click on the "change HTML" button
+    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/infowindow_click2.png">
  
