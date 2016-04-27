@@ -23,3 +23,19 @@
 1. Drag the rectangle left and right and observe how the data changes on the map
 
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Palladio_timeline.png">
+
+### Faceted browsing
+1. Click on the "Facet" button
+1. For "Dimensions", choose "Photographer"
+1. Click on individual photographers and observe the map. How do different photographers differ from one another?
+
+### Gallery view
+1. Click on the "Gallery" button
+1. Apply the following settings:
+
+    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Palladio_Gallery_options.png">
+
+### Combining filters
+1. In Gallery view, click on the "Timeline" button and filter by years.
+
+
