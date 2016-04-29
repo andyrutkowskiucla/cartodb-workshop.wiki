@@ -18,7 +18,9 @@ OK, great. Now for the fun part. This web template is fully functioning. If you 
 Each story element is attached to markdown coding in the right hand work space. Make a change in the work space and it will automatically be reflected in the main template. Simple as 1, 2, and map!
 
 Lets make a very simple StoryMap that introduces the LA Times Photo Map and highlights an image from the collection.
-The first thing we will do is add the dataset
+The first thing we will do is add the LA Times Photo Map to the template. If you go back to your CartoDB account, pull up the LA Times Photo Map and then click on "Publish." This time copy the code from the CartoDB.JS section:
+
+<img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/storytelling5.JPG">
 
 ### Your first odyssey.js story
 ###How to add more states
