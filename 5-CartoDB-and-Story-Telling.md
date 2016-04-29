@@ -43,7 +43,3 @@ Now we need to center the map so you can see your data, which is located mostly 
 L.marker([37.7620, -122.4385]).actions.addRemove(S.map) 
 
 
-### Your first odyssey.js story
-###How to add more states
-###Adding images to your story
-###Exporting your story
