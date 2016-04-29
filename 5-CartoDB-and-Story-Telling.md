@@ -3,7 +3,7 @@
 1. Click on the "Create a story" link on the middle of the page
  <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/storytelling1.JPG">
 1. Then click on the "Slides" Template
-   
+1. Make sure that your url is http:// and not https:// - it won't work properely unless you make this switch.
 <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/storytelling2.JPG">
 1. 
 <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/storytelling3.JPG">
