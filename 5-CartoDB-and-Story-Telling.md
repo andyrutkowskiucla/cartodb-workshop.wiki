@@ -45,3 +45,9 @@ If you did it right you should have Los Angeles centered and your data on the ma
 So right now the title of the map says "Your first Odyssey.JS story". Change it to something else. Maybe LA Times Photo Map? Or something snappier? Just change the title in the first section to whatever you want to name it. Hopefully you are seeing a pattern at this point;-)
 
 <img width=400 src="https://github.com/uclamapshare/cartodb-workshop/blob/master/images/storytelling9.JPG">
+
+Now, pick a photo or two. Use the [Lat Long Finder](http://getlatlon.yohman.com/) to get the coordinates for the photo. Go to the next section in the work space that begins with "Add more states" Change the title to "My first photo" or something else. Next change the zoom. The lower the number, like 1, the more expansive a view you get. Change the number to 16. That should be nice and up close to whatever photo you choose. Now change the text in that section to describe your photo. The text currently begins with "By Adding New . . ." just delete all of that and type in something new. 
+
+If you did everything correctly you should have something like this, depending on your coordinates:
+
+<img width=400 src="https://github.com/uclamapshare/cartodb-workshop/blob/master/images/storytelling10.JPG">
