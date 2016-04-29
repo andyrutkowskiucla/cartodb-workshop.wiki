@@ -31,10 +31,10 @@ We would like a photo to appear when we hover over each marker. Also, if you cli
 		<a href="#close" class="cartodb-popup-close-button close">x</a>
 		<div class="cartodb-popup-content-wrapper">
 			<div class="cartodb-popup-content">
-				<a href="{{imageurl}}" target="_blank">
-					<img width=300 src="{{imageurl}}">
-				</a>
 				<p>{{title}}</p>
+				<a href="{{imageurl}}" target="_blank">
+					<img width=200 src="{{imageurl}}">
+				</a>
 			</div>
 		</div>
 		<div class="cartodb-popup-tip-container"></div>
