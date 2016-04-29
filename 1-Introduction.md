@@ -2,9 +2,9 @@
 
 # What can CartoDB do?
 * <a href="http://graphics.latimes.com/homeless-los-angeles-2015/" target="_blank">Where are L.A. County’s homeless?</a>
-* <a href="http://graphics.latimes.com/kobe-every-shot-ever/" target="_blank">Kobe's every shot</a>
 * <a href="https://briankilmartin.cartodb.com/viz/54ddb5c0-f80e-11e5-9a9c-0e5db1731f59/embed_map" target="_blank">Panama papers</a>
 * <a href="http://photogrammar.yale.edu/map/" target="_blank">Photogrammar</a>
 * <a href="http://sandbox.idre.ucla.edu/web/ud" target="_blank">Urban Displacement</a>
+* <a href="http://graphics.latimes.com/kobe-every-shot-ever/" target="_blank">Kobe's every shot</a>
 
 <a href="https://docs.google.com/forms/d/1-TgUqNksRfwdbU708rx0c3dveB6gxXT71HUY3InLtQk/viewform" target="_blank">Feedback Survey</a>
