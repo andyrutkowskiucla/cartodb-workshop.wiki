@@ -9,5 +9,4 @@
 * <a href="http://sandbox.idre.ucla.edu/web/ud" target="_blank">Urban Displacement</a>
 * <a href="http://graphics.latimes.com/kobe-every-shot-ever/" target="_blank">Kobe's every shot</a>
 
-<a href="https://docs.google.com/forms/d/1-TgUqNksRfwdbU708rx0c3dveB6gxXT71HUY3InLtQk/viewform" target="_blank">Feedback Survey</a>
 
