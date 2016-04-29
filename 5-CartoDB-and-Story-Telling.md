@@ -51,3 +51,6 @@ Now, pick a photo or two. Use the [Lat Long Finder](http://getlatlon.yohman.com/
 If you did everything correctly you should have something like this, depending on your coordinates:
 
 <img width=400 src="https://github.com/uclamapshare/cartodb-workshop/blob/master/images/storytelling10.JPG">
+
+Congratulations! You have just made a very simple storymap!
+
