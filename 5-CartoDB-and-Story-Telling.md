@@ -38,10 +38,10 @@ Now we need to center the map so you can see your data, which is located mostly 
 
 <img width=400 src="https://github.com/uclamapshare/cartodb-workshop/blob/master/images/storytelling7.JPG">
 
-- center: [34.03615966431568, -118.27262878417969]
-- zoom: 9
-L.marker([37.7620, -122.4385]).actions.addRemove(S.map) 
-
 If you did it right you should have Los Angeles centered and your data on the map:
 
 <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/storytelling8.JPG">
+
+So right now the title of the map says "Your first Odyssey.JS story". Change it to something else. Maybe LA Times Photo Map? Or something snappier? Just change the title in the first section to whatever you want to name it. Hopefully you are seeing a pattern at this point;-)
+
+<img width=400 src="https://github.com/uclamapshare/cartodb-workshop/blob/master/images/storytelling9.JPG">
