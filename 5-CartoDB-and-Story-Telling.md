@@ -34,12 +34,16 @@ vizjson: "https://andyrutkowski.cartodb.com/api/v2/viz/a4520d98-0c06-11e6-8081-0
 
 <img width=400 src="https://github.com/uclamapshare/cartodb-workshop/blob/master/images/storytelling6.JPG">
 
-Now we need to center the map so you can see your data, which is located mostly in Los Angeles. Using this nifty [Lat Long Finder](http://getlatlon.yohman.com/) drop a pin in the center of Los Angeles and retrieve the lat long coordinates. You will want to copy and paste them in the second section of your workspace, where you see center":
+Now we need to center the map so you can see your data, which is located mostly in Los Angeles. Using this nifty [Lat Long Finder](http://getlatlon.yohman.com/) drop a pin in the center of Los Angeles and retrieve the lat long coordinates. You will want to copy and paste them in the second section of your workspace, where you see center:
 
 #Your first odyssey.js story
 ```
 - center: [34.03615966431568, -118.27262878417969]
 - zoom: 9
 L.marker([37.7620, -122.4385]).actions.addRemove(S.map) 
+
+If you did it right you should have Los Angeles centered and your data on the map:
+
+<img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/storytelling8.JPG">
 
 
