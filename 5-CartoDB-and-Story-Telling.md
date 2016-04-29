@@ -17,6 +17,9 @@ OK, great. Now for the fun part. This web template is fully functioning. If you 
 
 Each story element is attached to markdown coding in the right hand work space. Make a change in the work space and it will automatically be reflected in the main template. Simple as 1, 2, and map!
 
+Lets make a very simple StoryMap that introduces the LA Times Photo Map and highlights an image from the collection.
+The first thing we will do is add the dataset
+
 ### Your first odyssey.js story
 ###How to add more states
 ###Adding images to your story
