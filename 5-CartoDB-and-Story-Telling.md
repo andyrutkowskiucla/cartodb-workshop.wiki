@@ -15,6 +15,8 @@ OK, great. Now for the fun part. This web template is fully functioning. If you 
 
 <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/storytelling4.JPG">
 
+Each story element is attached to markdown coding in the right hand work space. Make a change in the work space and it will automatically be reflected in the main template. Simple as 1, 2, and map!
+
 ### Your first odyssey.js story
 ###How to add more states
 ###Adding images to your story
