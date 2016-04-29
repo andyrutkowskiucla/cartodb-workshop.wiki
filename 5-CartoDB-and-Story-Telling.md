@@ -4,10 +4,11 @@
  <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/storytelling1.JPG">
 1. Then click on the "Slides" Template
 1. Make sure that your url is http:// and not https:// - it won't work properely unless you make this switch.
+
 <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/storytelling2.JPG">
-1. 
+
 <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/storytelling3.JPG">
-You should see this page
+1. You should see this page
 
 ### Your first odyssey.js story
 ###How to add more states
