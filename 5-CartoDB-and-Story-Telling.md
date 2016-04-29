@@ -11,6 +11,9 @@
 
 <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/storytelling3.JPG">
 
+OK, great. Now for the fun part. This web template is fully functioning. If you want you can tour this site by using the arrows in the left hand "storytour" window.
+
+<img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/storytelling4.JPG">
 
 ### Your first odyssey.js story
 ###How to add more states
