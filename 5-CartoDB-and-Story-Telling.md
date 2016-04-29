@@ -22,6 +22,13 @@ The first thing we will do is add the LA Times Photo Map to the template. If you
 
 <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/storytelling5.JPG">
 
+Now go back to the Odyssey.JS template and add the following to the very first section of your work space:
+vizjson: followed by the URL from your CartoDB LA Times map in quotes the whole thing should look like this:
+vizjson: "https://andyrutkowski.cartodb.com/api/v2/viz/a4520d98-0c06-11e6-8081-0e98b61680bf/viz.json"
+
+<img width=400 src="https://github.com/uclamapshare/cartodb-workshop/blob/master/images/storytelling6.JPG">
+
+
 ### Your first odyssey.js story
 ###How to add more states
 ###Adding images to your story
