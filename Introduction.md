@@ -1,24 +1,7 @@
-1 Introduction
+Welcome to the cartodb-workshop wiki!
 
-Home
-1 Introduction
-2 Getting started with CartoDB
-3 Working with your own data
-4 Palladio
-5 CartoDB and Story Telling
-Feedback Survey
-Clone this wiki locally
+We will be using Live notes for the class. Feel free to share thoughts, ideas, and notes here with us and your fellow workshop attendees.
 
+This workshop is intended as a hands on introduction to using CartoDB for mapping and spatial research. It is broken up into several parts and you can use the navigation pages to the right to go to any part of the workshop. We have included bonus sections on Palladio, a tool we like for visualizing and better understanding your data, and on storytelling using CartoDB's OdysseyJS platform.
 
-https://github.com/uclamapshare/cartodb-workshop.wiki.git
- Clone in Desktop
-Open Notebook: Use the following Google Doc during this workshop
-What can CartoDB do?
-Where are L.A. County’s homeless?
-Suburban, Urban, and Rural in LA
-Panama papers
-Photogrammar
-Black Germany
-NYCHenge
-Urban Displacement
-Kobe's every shot
+Link to Workshop - http://bit.ly/cartodbUCLA
