@@ -1,5 +1,6 @@
 ### Getting started with Palladio
 1. Go to <a href="http://palladio.designhumanities.org/">Palladio</a> and learn about what you can do there
+1. Also check out Miriam Posner's great Palladio [tutorial](http://miriamposner.com/blog/getting-started-with-palladio/) for even more hands on instructino.
 1. Click on the "Start" link at the top of the page
 1. Drag and drop the class data into the Load window
 
