@@ -9,6 +9,7 @@
 1. Click on the word "Year" and change the data type from "Number" to "Date"
 
 ### Map the photos
+
     <img width=400 src="https://raw.githubusercontent.com/andyrutkowskiucla/cartodb-workshop/master/images/Palladio_number_to_date.png">
 1. Click on the "Map" tab
 1. Click on the "New layer" button
